@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Vinicius Marques 👋
 
-<!--
-**oviniciusmarques/oviniciusmarques** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** construindo minha base em **C# .NET** e **cibersegurança**, um projeto de cada vez.
 
-Here are some ideas to get you started:
+## O que estou estudando agora
+- 💻 **C# .NET** — trilha do zero ao estágio: lógica, orientação a objetos, APIs e banco de dados
+- 🛡️ **Cibersegurança** — fundamentos, redes, Linux e laboratórios práticos em máquina virtual
+- 🌎 **Inglês** — conversação para trabalhar com tecnologia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+- Projetos da faculdade e dos meus estudos ficam nos repositórios abaixo, cada um com README explicando o que foi feito e o que aprendi.
+
+## Objetivo
+Conquistar minha primeira oportunidade em tecnologia (estágio ou vaga júnior) mostrando evolução constante e projetos reais.
+
+📫 Contato: contatomarquesvinicius@gmail.com
